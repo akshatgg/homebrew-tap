@@ -22,7 +22,7 @@ cask "pastewise" do
 
   name "Pastewise"
   desc "Paste AI answers into Notion, Confluence and Medium with real formatting"
-  homepage "https://pastewise.akshatgg.in"
+  homepage "https://pastewise.akshatgg.in/"
 
   depends_on macos: :ventura
 

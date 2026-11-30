@@ -7,15 +7,15 @@
 # notarized (that needs a paid Apple Developer ID).
 
 cask "clean-paste" do
-  version "0.1.1"
+  version "0.1.2"
 
   on_arm do
-    sha256 "515d25d67ebdd4f8fb0157a88b3c831e02191b8addc7af27fb861c71f966ad5c"
+    sha256 "49f82174a0eea832b6aa26d547c5c6e4a267b8ab83b1472d24a2ca33c381e8ef"
 
     url "https://github.com/akshatgg/clean-paste/releases/download/v#{version}/Clean-Paste-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "053096ec16f58947c70fb78636fa0cda7582673b28a168c56aea79ef98f46b4d"
+    sha256 "ffb66efa0844cefc2be300afab4972dcd65b3537aed71bf829afe5ab0a8dac73"
 
     url "https://github.com/akshatgg/clean-paste/releases/download/v#{version}/Clean-Paste-#{version}-x64.dmg"
   end

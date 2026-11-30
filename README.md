@@ -2,13 +2,13 @@
 
 Homebrew casks for [Souffleur](https://getsouffleur.vercel.app), [Loupe](https://loupeapp.vercel.app) and
 [Buddy](https://buddywrites.vercel.app) and
-[Clean Paste](https://github.com/akshatgg/clean-paste).
+[Pastewise](https://pastewise.akshatgg.in).
 
 ```bash
 brew install --cask akshatgg/tap/souffleur
 brew install --cask akshatgg/tap/loupe
 brew install --cask akshatgg/tap/buddy
-brew install --cask akshatgg/tap/clean-paste
+brew install --cask akshatgg/tap/pastewise
 ```
 
 `akshatgg/tap/loupe` is always the newest Loupe release. To install an older
@@ -36,8 +36,8 @@ is notarised.
 Source: [akshatgg/Souffleur](https://github.com/akshatgg/Souffleur) ·
 [akshatgg/loupe](https://github.com/akshatgg/loupe) ·
 [akshatgg/Buddy](https://github.com/akshatgg/Buddy) ·
-[akshatgg/clean-paste](https://github.com/akshatgg/clean-paste)
+[akshatgg/pastewise](https://github.com/akshatgg/pastewise)
 
-The Clean Paste cask is written by `scripts/update-cask.js` in
-[akshatgg/clean-paste](https://github.com/akshatgg/clean-paste) and updated by its
+The Pastewise cask is written by `scripts/update-cask.js` in
+[akshatgg/pastewise](https://github.com/akshatgg/pastewise) and updated by its
 Release workflow.

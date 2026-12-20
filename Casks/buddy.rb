@@ -9,8 +9,8 @@
 # Apple Developer ID).
 
 cask "buddy" do
-  version "1.4.9"
-  sha256 "ece72e81694e82140b3851460874238ef0953fa28acdcfaf53702e1d5c713cfe"
+  version "1.5.0"
+  sha256 "4acbd64410232cba0149b334a5043d570900b4585713bd625a7727e27e1b63e1"
 
   url "https://github.com/akshatgg/Buddy/releases/download/v#{version}/Buddy-arm64.dmg"
   name "Buddy"

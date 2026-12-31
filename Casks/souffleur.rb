@@ -14,20 +14,20 @@
 # The release workflow regenerates and publishes it; by hand: npm run cask:update
 
 cask "souffleur" do
-  version "1.2.0"
+  version "1.3.0"
 
   on_arm do
-    sha256 "eeb672bfa93ad5fd338fff07e42d2b6746f61d10d55e0b1821c1f6af2b071cca"
+    sha256 "2bbfd1834bbd9c147abcbc9e079006a1a620547e7000dc9e27a3e5720953b0ab"
     url "https://github.com/akshatgg/souffleur-releases/releases/download/v#{version}/Souffleur-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "b36a6825ea828f0f77e2ccca41aafaee198fa16e07f903d9d1078983c25cc42c"
+    sha256 "11824b025cef441204c3f4935a5a439fdf2e677778dedc16d8e368f31d0f0ecb"
     url "https://github.com/akshatgg/souffleur-releases/releases/download/v#{version}/Souffleur-#{version}.dmg"
   end
 
   name "Souffleur"
   desc "Screen-share-invisible AI overlay that reads your screen and hears your calls"
-  homepage "https://getsouffleur.vercel.app"
+  homepage "https://souffleur.akshatgg.in"
 
   depends_on macos: :ventura
 

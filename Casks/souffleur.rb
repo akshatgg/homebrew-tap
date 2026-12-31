@@ -14,14 +14,14 @@
 # The release workflow regenerates and publishes it; by hand: npm run cask:update
 
 cask "souffleur" do
-  version "1.3.0"
+  version "1.3.1"
 
   on_arm do
-    sha256 "2bbfd1834bbd9c147abcbc9e079006a1a620547e7000dc9e27a3e5720953b0ab"
+    sha256 "5e2cf7704ef2682839a6986b4ff8729b5cc9456dc8f3ded688f6bf3ace19a09c"
     url "https://github.com/akshatgg/souffleur-releases/releases/download/v#{version}/Souffleur-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "11824b025cef441204c3f4935a5a439fdf2e677778dedc16d8e368f31d0f0ecb"
+    sha256 "bc23380a22088a678ce0b12ff2c4abd2cad878f13ced5790790136867c8373b5"
     url "https://github.com/akshatgg/souffleur-releases/releases/download/v#{version}/Souffleur-#{version}.dmg"
   end
 
